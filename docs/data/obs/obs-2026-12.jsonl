@@ -1485,3 +1485,15 @@
 {"ts": "2026-12-03T16:15", "dir": "RET", "code": "KBV", "d": "2027-03-26", "p": 2664, "a": "ไทยเวียดเจ๊ทแอร์", "src": "gf"}
 {"ts": "2026-12-03T16:15", "dir": "OUT", "code": "KBV", "d": "2027-03-23", "p": 2250, "a": "Thai Vietjet Air", "src": "trip"}
 {"ts": "2026-12-03T16:15", "dir": "RET", "code": "KBV", "d": "2027-03-26", "p": 2523, "a": "Thai AirAsia", "src": "trip"}
+{"ts": "2026-12-03T19:30", "dir": "OUT", "code": "DMK", "d": "2027-06-19", "p": 1910, "a": "Thai AirAsia", "src": "trip"}
+{"ts": "2026-12-03T19:30", "dir": "RET", "code": "DMK", "d": "2027-06-23", "p": 1335, "a": "Thai AirAsia", "src": "trip"}
+{"ts": "2026-12-03T19:30", "dir": "OUT", "code": "BKK", "d": "2027-06-16", "p": 1405, "a": "Thai Vietjet Air", "src": "trip"}
+{"ts": "2026-12-03T19:30", "dir": "RET", "code": "BKK", "d": "2027-06-19", "p": 1420, "a": "Bangkok Airways", "src": "trip"}
+{"ts": "2026-12-03T19:30", "dir": "OUT", "code": "HKT", "d": "2027-04-27", "p": 2690, "a": "Thai AirAsia", "src": "trip"}
+{"ts": "2026-12-03T19:30", "dir": "RET", "code": "HKT", "d": "2027-04-30", "p": 3580, "a": "Thai Vietjet Air", "src": "trip"}
+{"ts": "2026-12-03T19:30", "dir": "OUT", "code": "HDY", "d": "2027-04-22", "p": 2485, "a": "Thai AirAsia", "src": "trip"}
+{"ts": "2026-12-03T19:30", "dir": "RET", "code": "HDY", "d": "2027-04-26", "p": 2485, "a": "Thai AirAsia", "src": "trip"}
+{"ts": "2026-12-03T19:30", "dir": "OUT", "code": "USM", "d": "2027-06-21", "p": 2680, "a": "Bangkok Airways", "src": "trip"}
+{"ts": "2026-12-03T19:30", "dir": "RET", "code": "USM", "d": "2027-06-26", "p": 2875, "a": "Bangkok Airways", "src": "trip"}
+{"ts": "2026-12-03T19:30", "dir": "OUT", "code": "KBV", "d": "2027-03-04", "p": 2260, "a": "Thai Vietjet Air", "src": "trip"}
+{"ts": "2026-12-03T19:30", "dir": "RET", "code": "KBV", "d": "2027-03-09", "p": 2528, "a": "Thai AirAsia", "src": "trip"}
